@@ -9,8 +9,6 @@ QNA 게시판에서 개발관련 질문 및 답변을 작성할 수 있습니다
 ![home](https://user-images.githubusercontent.com/79124915/168949920-33017af8-edf6-491a-b2ac-3c4ac466c980.PNG)
 
 
-![채널소개](https://user-images.githubusercontent.com/79124915/168950014-143399d8-be51-4f21-bc41-02713cd806b9.PNG)
-
 
 
 # 문서
