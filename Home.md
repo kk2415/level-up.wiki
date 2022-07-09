@@ -10,7 +10,7 @@
 ##### [어플리케이션 아키텍처](https://github.com/kk2415/level-up/wiki/%EC%96%B4%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
 
-## 고민 지점
+## 프로젝트 유지보수
 ##### [성능개선 경험](https://github.com/kk2415/level-up/wiki/%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0-%EA%B2%BD%ED%97%98)
 
 
